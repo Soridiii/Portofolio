@@ -1,0 +1,26 @@
+
+
+# --- Model ---
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+*.pkl
+.env
+.pytest_cache
+.htmlcov
+
+
+# --- Editor/OS Files ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Global Node Modules ---
+node_modules/
+*.log
